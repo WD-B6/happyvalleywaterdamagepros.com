@@ -1,0 +1,20 @@
+{
+ "name": "Happy Valley Water Damage Pros",
+ "short_name": "HV Water Damage",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#F3F1FF",
+ "theme_color": "#3B2FD6",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
